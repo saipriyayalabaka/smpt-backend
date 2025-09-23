@@ -7,4 +7,4 @@ def get_connection():
         "DATABASE=SMPT_DB;"
         "Trusted_Connection=yes;"
     )
-    return conn
+    #dummy
